@@ -10,7 +10,7 @@ At **JuniorZ**, I'm working with a team to build a full-stack web application us
 A desktop app for managing deliveries, built with C#, .NET 8 and WPF. Administrators can track deliveries on a live dashboard, while couriers manage their assignments in a separate view.
 
 ### [Software Engineering Study Tool](https://github.com/tuviasu/se-151060-study)
-I built this tool to prepare for my software engineering exam. It explains each answer, brings back questions I missed and lets me practice under timed conditions.
+I built this tool with the help of AI to prepare for my software engineering exam. It explains each answer, brings back questions I missed and lets me practice under timed conditions.
 
 [Try the study tool in Hebrew →](https://tuviasu.github.io/se-151060-study/Study.html)
 
